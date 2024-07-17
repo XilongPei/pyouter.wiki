@@ -1,0 +1,2 @@
+[@幻灰龙](https://weibo.com/u/1873355712)
+Python 代码非常容易写成一堆散乱的脚本。语言过于自由，以至于大部分人写出来的代码毫无结构化很快就难以维护。我和[@一个动态类型的幽灵](https://weibo.com/n/%E4%B8%80%E4%B8%AA%E5%8A%A8%E6%80%81%E7%B1%BB%E5%9E%8B%E7%9A%84%E5%B9%BD%E7%81%B5) 之前一起合作的时候写过一个简单的pyouter项目来简单的解决这个问题，让Python命令行程序有层次的组装，同时提供层次结构的命令行调用。现在我又简单的升级了下，初步让它支持async，同时支持了任意节点的执行，节点下的树会被递归并发执行。直接看例子: github.com/fanfeilong/pyouter/blob/main/src/tests/test.py
